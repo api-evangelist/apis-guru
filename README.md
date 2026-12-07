@@ -72,43 +72,41 @@ APIs.guru is an open source, community-driven directory of public REST API defin
 
 Everything profiled for APIs.guru is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apis-guru/](https://apis.io/providers/apis-guru/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [APIs.guru APIs API](https://apis.io/apis/apis-guru/apis-guru-apis-api/) — Actions relating to APIs in the collection
+- [APIs.guru Documents API](https://apis.io/apis/apis-guru/apis-guru-documents-api/) — The documents API from APIs.guru, for documents.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/apis-guru/](https://apis.io/graphqls/apis-guru/apis-guru-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apis Guru Agentic Access](https://apis.io/agentic-access/apis-guru/apis-guru-agentic-access/)
+- [APIs.guru Agentic Access](https://apis.io/agentic-access/apis-guru/apis-guru-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
 - [APIs](https://apis.io/schemas/apis-guru/apis-guru-ap-is/)
 - [API](https://apis.io/schemas/apis-guru/apis-guru-api/)
 - [ApiVersion](https://apis.io/schemas/apis-guru/apis-guru-api-version/)
+- [BatchUpdateDocumentRequest](https://apis.io/schemas/apis-guru/apis-guru-batch-update-document-request/)
+- [BatchUpdateDocumentResponse](https://apis.io/schemas/apis-guru/apis-guru-batch-update-document-response/)
+- [Document](https://apis.io/schemas/apis-guru/apis-guru-document/)
 - [Metrics](https://apis.io/schemas/apis-guru/apis-guru-metrics/)
 
 #### JSON Structure (4)
 
 Data models expressed in JSON Structure.
 
-- [Apis Guru Ap Is Structure](https://apis.io/json-structure/apis-guru/apis-guru-ap-is-structure/)
-- [Apis Guru Api Structure](https://apis.io/json-structure/apis-guru/apis-guru-api-structure/)
-- [Apis Guru Api Version Structure](https://apis.io/json-structure/apis-guru/apis-guru-api-version-structure/)
-- [Apis Guru Metrics Structure](https://apis.io/json-structure/apis-guru/apis-guru-metrics-structure/)
+- [APIs.guru Ap Is Structure](https://apis.io/json-structure/apis-guru/apis-guru-ap-is-structure/)
+- [APIs.guru Api Structure](https://apis.io/json-structure/apis-guru/apis-guru-api-structure/)
+- [APIs.guru Api Version Structure](https://apis.io/json-structure/apis-guru/apis-guru-api-version-structure/)
+- [APIs.guru Metrics Structure](https://apis.io/json-structure/apis-guru/apis-guru-metrics-structure/)
 
 #### JSON-LD (1)
 
@@ -126,10 +124,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Apis Guru Ap Is Example](https://apis.io/examples/apis-guru/apis-guru-ap-is-example/)
-- [Apis Guru Api Example](https://apis.io/examples/apis-guru/apis-guru-api-example/)
-- [Apis Guru Api Version Example](https://apis.io/examples/apis-guru/apis-guru-api-version-example/)
-- [Apis Guru Metrics Example](https://apis.io/examples/apis-guru/apis-guru-metrics-example/)
+- [APIs.guru Ap Is Example](https://apis.io/examples/apis-guru/apis-guru-ap-is-example/)
+- [APIs.guru Api Example](https://apis.io/examples/apis-guru/apis-guru-api-example/)
+- [APIs.guru Api Version Example](https://apis.io/examples/apis-guru/apis-guru-api-version-example/)
+- [APIs.guru Metrics Example](https://apis.io/examples/apis-guru/apis-guru-metrics-example/)
 
 #### Collections (1)
 
@@ -137,36 +135,37 @@ Postman and Open Collection request collections.
 
 - [.guru APIs API](https://apis.io/collections/apis-guru/open-apis-guru-apis-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [APIs.guru — jsonschema rules](https://apis.io/rules/apis-guru/apis-guru-jsonschema-spectral-rules/)
+- [APIs.guru API Rules](https://apis.io/rules/apis-guru/apis-guru-rules/)
 - [APIs.guru API Rules](https://apis.io/rules/apis-guru/apis-guru-spectral-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apis Guru Domain Security](https://apis.io/security/apis-guru/apis-guru-domain-security/)
+- [APIs.guru Domain Security](https://apis.io/security/apis-guru/apis-guru-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apis Guru Plans Pricing](https://apis.io/plans/apis-guru/apis-guru-plans-pricing/)
+- [APIs.guru Plans Pricing](https://apis.io/plans/apis-guru/apis-guru-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apis Guru Rate Limits](https://apis.io/rate-limits/apis-guru/apis-guru-rate-limits/)
+- [APIs.guru Rate Limits](https://apis.io/rate-limits/apis-guru/apis-guru-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apis Guru Finops](https://apis.io/finops/apis-guru/apis-guru-finops/)
+- [APIs.guru Finops](https://apis.io/finops/apis-guru/apis-guru-finops/)
 
 ## Where to find this API
 
@@ -174,13 +173,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://apis.guru)
 - [Documentation](https://apis.guru/api-doc)
+- [Pricing](https://apis.guru/apis/nexmo.com/pricing)
 - [Support](https://github.com/APIs-guru/openapi-directory/issues)
 - [Blog](https://apis.guru/blog)
+- [Security](https://apis.guru/apis/azure.com/security)
 - [GitHub](https://github.com/APIs-guru)
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.3** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -191,7 +192,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 21.4 |
 | Access clarity | 7.9 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 24.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,6 +215,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
