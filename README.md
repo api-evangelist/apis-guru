@@ -135,6 +135,12 @@ Postman and Open Collection request collections.
 
 - [.guru APIs API](https://apis.io/collections/apis-guru/open-apis-guru-apis-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [APIs.guru Apis Api Overlay](https://apis.io/overlays/apis-guru/apis-guru-apis-api-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -143,11 +149,18 @@ Spectral rulesets for the provider's contracts.
 - [APIs.guru API Rules](https://apis.io/rules/apis-guru/apis-guru-rules/)
 - [APIs.guru API Rules](https://apis.io/rules/apis-guru/apis-guru-spectral-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [APIs.guru Authentication](https://apis.io/security/apis-guru/apis-guru-authentication/)
 - [APIs.guru Domain Security](https://apis.io/security/apis-guru/apis-guru-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [APIs.guru Scopes](https://apis.io/scopes/apis-guru/apis-guru-scopes/)
 
 #### Plans and pricing (1)
 
